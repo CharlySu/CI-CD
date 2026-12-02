@@ -13,6 +13,7 @@ function createApp(repository) {
       res.status(503).json({ status: 'unavailable' });
     }
   });
+  funcionQueNoExiste();
   app.get('/version', (req, res) =>
     res.json({
       sha: process.env.GIT_SHA || process.env.RENDER_GIT_COMMIT || 'local',
