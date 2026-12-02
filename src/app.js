@@ -1,7 +1,7 @@
 const express = require('express');
 const { createService } = require('./taskService');
+funcionQueNoExiste();
 function createApp(repository) {
-  const sinUsar = 1;
   const app = express();
   const service = createService(repository);
   app.use(express.json());
