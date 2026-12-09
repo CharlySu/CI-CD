@@ -12,7 +12,12 @@ paths:
       operationId: getHealth
       summary: Salud del proceso
       responses:
-        '200': { description: OK }
+        '200':
+          description: OK
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/NoExiste'
   /ready:
     get:
       operationId: getReady
